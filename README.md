@@ -1,34 +1,31 @@
 # Oscar Cobbe
 
-Founder of [FourWinds Digital](https://fourwindsdigital.com). I build websites, booking systems, CRMs and Google Ads setups for Irish small businesses, and run them once they are live. I study Business and Management at TU Dublin, and I'm on exchange at Southern Utah University for 2026–27.
+Founder and Director of [FourWinds](https://fourwinds.ie) (Osajan Limited, Ireland). I built **[Eurus](https://eurus.ie)**, compliance software that reads a firm's systems against GDPR, NIS2, DORA, the EU AI Act and ISO 27001 and keeps proof an auditor can verify. I direct AI coding agents, set the bar and own the result.
 
-**[Portfolio and case studies](https://oscarcobbe.fourwindsdigital.com)** · [LinkedIn](https://www.linkedin.com/in/oscarcobbe) · oscar@fourwindsdigital.com
+Business and Management at TU Dublin (First Class, 89% average) · exchange at Southern Utah University, 2026–27 (3.9 GPA) · open to summer 2027 internships.
 
-[77 films](https://oscarcobbe.fourwindsdigital.com/films) · [93 articles and guides](https://oscarcobbe.fourwindsdigital.com/writing) · [Brochures, decks and sample reports](https://oscarcobbe.fourwindsdigital.com/documents)
+**[Portfolio and case studies](https://oscarcobbe.fourwindsdigital.com)** · [LinkedIn](https://www.linkedin.com/in/oscarcobbe) · oscar@fourwinds.ie
+
+**6,392 commits** to production branches since April 2026 · **836** pull requests merged · counted 1 December 2026
 
 ## What I've built
 
-Everything here is live and used by real businesses.
-
 | Project | What it does | Live |
 |---|---|---|
-| **SmartCare Living** | Website for a fall-detection installer, with a six-question setup finder, online booking into the owner's Google Calendar, and a Family Advice Centre of eight guides. Enquiry alerts by email and SMS, consent-aware Google Ads and GA4 tracking, and 24 health checks every 15 minutes. | [smartcareliving.ie](https://www.smartcareliving.ie) |
-| **Smart Space** | A smart doorbell and camera installer. I took over its website in April 2026 and replaced the Shopify checkout with Stripe. The owner now has a CRM for enquiries and orders, and approves every email before it reaches a customer. Its Google Ads campaigns show, for each enquiry, whether Google counted it. | [smart-space.ie](https://smart-space.ie) |
-| **FourWinds Digital** | My own company's website, with a free compliance check. Its client portal holds each client's compliance record, reporting, automations and an outreach CRM. Scheduled jobs scan client websites and email security, and report back. | [fourwindsdigital.com](https://fourwindsdigital.com) |
-| **Salon booking platform** | Online booking and back office for hair and beauty salons: diary, staff, services, prices, gift vouchers and a till. Each salon gets its own branded site on the same platform. | [Sample salon](https://salon-platform-five.vercel.app/?app=c32837d553595636) |
-| **Wicklow Pilates Studio** | Website for a reformer Pilates studio, with the class timetable and specialist programmes. Built for phones first. | [wicklowpilatesstudio.ie](https://wicklowpilatesstudio.ie) |
-| **Booking engine** | One booking system behind two businesses' websites, writing straight into the owner's Google Calendar. It replaced Calendly in October 2026. Two customers can never hold the same slot. | [Code](https://github.com/oscarcobbe/booking-engine) |
+| **Eurus** | Connects to a firm's systems (identity, email, files, accounts, HR, CRM, cloud and code, website forms), works out which of five EU laws apply, runs 80 checks as each record arrives and 23 compliance workflows, drafts each fix for a person to approve, and chains every result with SHA-256. 2,264 commits from first commit on 29 October to 1 December. | [eurus.ie](https://eurus.ie) · [case study](https://oscarcobbe.fourwindsdigital.com/work/eurus) |
+| **FourWinds** | The company that makes Eurus, incorporated 26 November 2026. The site explains the five laws and runs seven free checks. Cardinal, its second product, builds bespoke AI tools and workflows, by invitation. | [fourwinds.ie](https://fourwinds.ie) |
+| **Smart Space** | A smart doorbell and camera installer. I took over its website in April 2026, replaced Shopify with Stripe, and built the owner's CRM, a booking engine on his Google Calendar and a home-network service. | [smart-space.ie](https://smart-space.ie) |
+| **SmartCare Living** | Website for a fall-detection installer, built in eight days: a six-question setup finder, bookings into the owner's calendar, a Family Advice Centre, and enquiry alerts by email and SMS. The client was an AI Awards 2026 finalist. | [smartcareliving.ie](https://www.smartcareliving.ie) |
+| **Booking engine** | One booking system behind two businesses' websites, writing straight into the owner's Google Calendar. Two customers can never hold the same slot. | [Code](https://github.com/oscarcobbe/booking-engine) |
 
 ## Public code
 
-- **[booking-engine](https://github.com/oscarcobbe/booking-engine)**: the booking engine above, with the client details taken out. It is tested against a fake Google Calendar that injects outages, timeouts, rate limits, lost answers and races, including 25 customers booking one slot at the same instant.
+- **[booking-engine](https://github.com/oscarcobbe/booking-engine)**: tested against a fake Google Calendar that injects outages, timeouts, rate limits, lost answers and races, including 25 customers booking one slot at the same instant.
 
-The client projects' code is private. I can show a reviewer one of them on request.
+The product and client code is private. I can walk a reviewer through it on request.
 
 ## How I work
 
-I find the business problem, decide what to build, and test it against the real thing before it goes live: real bookings, real payments, real emails.
+Find what costs the business money or time, write down what done looks like, direct the build, and prove it on the real thing before launch. After launch, checks gate every deploy, and a check that cannot read its source never counts as passed.
 
-I build with AI coding tools (Claude Code). I set the requirements, review the work, and run the checks and the launch.
-
-**Tools:** TypeScript, Next.js, Postgres (Supabase), Vercel, Stripe, Google Calendar API, Google Ads, GA4.
+**Tools:** TypeScript, Next.js, Postgres (Supabase), Vercel, Stripe, Google and Microsoft APIs, MCP, Claude Code · Excel models, SQL, Python (pandas), Tableau, Xero, QuickBooks.
