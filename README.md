@@ -4,7 +4,7 @@ Founder and Director of [FourWinds](https://fourwinds.ie) (Osajan Limited, Irela
 
 Business and Management at TU Dublin (First Class, 89% average) · exchange at Southern Utah University, 2026–27 (3.9 GPA) · open to summer 2027 internships.
 
-**[Portfolio and case studies](https://oscarcobbe.fourwindsdigital.com)** · [LinkedIn](https://www.linkedin.com/in/oscarcobbe) · oscar@fourwinds.ie
+**[Portfolio and case studies](https://oscarcobbe.fourwinds.ie)** · [LinkedIn](https://www.linkedin.com/in/oscarcobbe) · oscar@fourwinds.ie
 
 **6,392 commits** to production branches since April 2026 · **836** pull requests merged · counted 1 December 2026
 
@@ -12,7 +12,7 @@ Business and Management at TU Dublin (First Class, 89% average) · exchange at S
 
 | Project | What it does | Live |
 |---|---|---|
-| **Eurus** | Connects to a firm's systems (identity, email, files, accounts, HR, CRM, cloud and code, website forms), works out which of five EU laws apply, runs 80 checks as each record arrives and 23 compliance workflows, drafts each fix for a person to approve, and chains every result with SHA-256. 2,264 commits from first commit on 29 October to 1 December. | [eurus.ie](https://eurus.ie) · [case study](https://oscarcobbe.fourwindsdigital.com/work/eurus) |
+| **Eurus** | Connects to a firm's systems (identity, email, files, accounts, HR, CRM, cloud and code, website forms), works out which of five EU laws apply, runs 80 checks as each record arrives and 23 compliance workflows, drafts each fix for a person to approve, and chains every result with SHA-256. 2,264 commits from first commit on 29 October to 1 December. | [eurus.ie](https://eurus.ie) · [case study](https://oscarcobbe.fourwinds.ie/work/eurus) |
 | **FourWinds** | The company that makes Eurus, incorporated 26 November 2026. The site explains the five laws and runs seven free checks. Cardinal, its second product, builds bespoke AI tools and workflows, by invitation. | [fourwinds.ie](https://fourwinds.ie) |
 | **Smart Space** | A smart doorbell and camera installer. I took over its website in April 2026, replaced Shopify with Stripe, and built the owner's CRM, a booking engine on his Google Calendar and a home-network service. | [smart-space.ie](https://smart-space.ie) |
 | **SmartCare Living** | Website for a fall-detection installer, built in eight days: a six-question setup finder, bookings into the owner's calendar, a Family Advice Centre, and enquiry alerts by email and SMS. The client was an AI Awards 2026 finalist. | [smartcareliving.ie](https://www.smartcareliving.ie) |
